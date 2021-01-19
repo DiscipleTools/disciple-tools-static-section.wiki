@@ -1,7 +1,5 @@
 Add a flexible section to the top navigation that you can add HTML or iFrame resources.
 
-## Purpose
-
 The initial application for this project was to take Google DataStudio reports
 and iframe them into the metrics area for the team to view. The visualizations were from
 the advertising and online training efforts. This data was important for the team in decision making
@@ -11,13 +9,19 @@ public amost any HTML page, like a list of downloadable resources, or the home p
 website.
 
 
-## Screenshots
+## Building in the Admin
 
 ![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-3.png)
 
 ![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-4.png)
 
 ![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-5.png)
+
+## Screenshots of User Interface
+
+![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-1.png)
+
+![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-2.png)
 
 
 
