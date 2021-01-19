@@ -10,43 +10,14 @@ plugin allows you to iframe in the reports hosted from Google Datastudio. It can
 public amost any HTML page, like a list of downloadable resources, or the home page of a key partner
 website.
 
-## Usage
-
-#### Will Do
-
-- Add a top-level navigation item with a custom label.
-- Add list items to a left menu similar to the metrics area of Disciple Tools.
-- Add, for every list item, a page with HTML/ iFrame content.
-
-#### Will Not Do
-
-- Do any API integrations or authentications.
-
-## Requirements
-
-- Disciple Tools Theme installed on a Wordpress Server
-
-## Installing
-
-Install as a standard Disciple.Tools/Wordpress plugin in the system Admin/Plugins area. Requires the user role of Administrator.
-
-The plugin is configured in the admin section of Disciple Tools. [See the wiki for a configuration guide.](https://github.com/DiscipleTools/disciple-tools-static-section/wiki)
-
-## Contribution
-
-Contributions welcome. You can report issues and bugs in the
-[Issues](https://github.com/DiscipleTools/disciple-tools-static-section/issues) section of the repo. You can present ideas
-in the [Discussions](https://github.com/DiscipleTools/disciple-tools-static-section/discussions) section of the repo. And
-code contributions are welcome using the [Pull Request](https://github.com/DiscipleTools/disciple-tools-static-section/pulls)
-system for git. For a more details on contribution see the
-[contribution guidelines](https://github.com/DiscipleTools/disciple-tools-static-section/blob/master/CONTRIBUTING.md).
-
 
 ## Screenshots
 
-![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-1.png)
+![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-3.png)
 
-![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-2.png)
+![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-4.png)
+
+![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-5.png)
 
 
 
