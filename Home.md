@@ -25,7 +25,11 @@ __Third, add content to the menu item.__
 
 ## Screenshots of User Interface
 
+By default the section loads a spinner, until the content loads from the REST API.
+
 ![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-1.png)
+
+Using an iframe, you can seamlessly include external charts and resources. 
 
 ![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-2.png)
 
