@@ -5,11 +5,13 @@ and iframe them into the metrics area for the team to view. The visualizations w
 the advertising and online training efforts. This data was important for the team in decision making
 and for basic encouragement and prayer. Rather than building a complex integration, this simple
 plugin allows you to iframe in the reports hosted from Google Datastudio. It can also be used to
-public amost any HTML page, like a list of downloadable resources, or the home page of a key partner
+public almost any HTML page, like a list of downloadable resources, or the home page of a key partner
 website.
 
 
 ## Building in the Admin
+
+First step, add a title to the section. This title will go at the top nav bar of the Disciple.Tools site.
 
 ![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-3.png)
 
