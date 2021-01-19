@@ -15,7 +15,11 @@ __First, add a title for the section section.__ This title will go at the top na
 
 ![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-3.png)
 
+__Second, add menu title.__
+
 ![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-4.png)
+
+__Third, add content to the menu item.__
 
 ![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-5.png)
 
