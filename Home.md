@@ -11,7 +11,7 @@ website.
 
 ## Building in the Admin
 
-First step, add a title to the section. This title will go at the top nav bar of the Disciple.Tools site.
+__First, add a title for the section section.__ This title will go at the top nav bar of the Disciple.Tools site.
 
 ![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-3.png)
 
