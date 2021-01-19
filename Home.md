@@ -1,7 +1,3 @@
-[![Build Status](https://travis-ci.com/DiscipleTools/disciple-tools-static-section.svg?branch=master)](https://travis-ci.com/DiscipleTools/disciple-tools-static-section.svg?branch=master)
-
-# Disciple Tools - Static Section
-
 Add a flexible section to the top navigation that you can add HTML or iFrame resources.
 
 ## Purpose
