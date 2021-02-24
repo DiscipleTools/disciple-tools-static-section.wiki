@@ -34,7 +34,11 @@ Using an iframe, you can seamlessly include external charts and resources.
 ![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-2.png)
 
 
+## Notes for data studio
 
+Make sure the you group the link with "embed" in it and make sure your report is sharing settings are set to "Public on the web" or "Anyone with the link can view".
+
+See  the "Embed via HTML iframe" section on [https://support.google.com/datastudio/answer/7450249?hl=en](https://support.google.com/datastudio/answer/7450249?hl=en)
 
 
 
