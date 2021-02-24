@@ -23,6 +23,12 @@ __Third, add content to the menu item.__
 
 ![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-5.png)
 
+Content example:
+
+```
+<iframe width="100%" height="1000px" src=“insert your google data studio link here" frameborder="0" style="border:0" allowfullscreen></iframe>
+```
+
 ## Screenshots of User Interface
 
 By default the section loads a spinner, until the content loads from the REST API.
