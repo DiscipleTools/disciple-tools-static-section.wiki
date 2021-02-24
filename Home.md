@@ -23,7 +23,7 @@ __Third, add content to the menu item.__
 
 ![screenshot](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-static-section/master/documentation/snapshot-5.png)
 
-Content example:
+Content example, adjust the **height** and **src** fields.
 
 ```
 <iframe width="100%" height="1000px" src=“insert your google data studio link here" frameborder="0" style="border:0" allowfullscreen></iframe>
